@@ -1,0 +1,17 @@
+# docker compose run --rm benchmark                                        # hidrogênio CPU x GPU
+# docker compose run --rm benchmark python benchmark_atomos_cpu_vs_gpu.py   # He..Ne CPU x GPU
+# docker compose run --rm -e VMC_BACKEND=gpu benchmark python vmc_atomos_slater_jastrow_numba.py
+services:
+  benchmark:
+    build: .
+    image: vmc-multielectron-atoms:gpu
+    user: "${UID:-1000}:${GID:-1000}"     # arquivos em resultados/ ficam no seu usuário
+    volumes:
+      - ./resultados:/app/resultados
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
