@@ -1,0 +1,13 @@
+CPU: 12 threads (12 núcleos lógicos)
+GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+alpha = 0.9, 1000 passos por walker, float64
+
+  walkers  CPU 1 thr (s) CPU 12 thr (s)    GPU (s)  GPU/CPU-N       E CPU       E GPU |dE|/erro
+     1024         0.0171         0.0036     0.0026       1.4x   -0.495184   -0.495184      0.00
+     4096         0.0634         0.0120     0.0050       2.4x   -0.494918   -0.494918      0.00
+    16384         0.2540         0.0362     0.0168       2.2x   -0.494894   -0.494894      0.00
+    65536         1.0064         0.1396     0.0618       2.3x   -0.494952   -0.494952      0.00
+   262144            nan         0.5629     0.2246       2.5x   -0.494957   -0.494957      0.00
+
+exato: E(alpha) = alpha^2/2 - alpha = -0.495000
+|dE|/erro < 1: CPU e GPU concordam dentro da barra de erro estatística.

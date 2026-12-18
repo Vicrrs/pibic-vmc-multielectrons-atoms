@@ -1,0 +1,61 @@
+{
+ "id": "20261217-000241-a9ccbc",
+ "experimento": "estabilidade",
+ "config": {
+  "atom": "C",
+  "backend": "python-cpu",
+  "experiment": "estabilidade",
+  "model": "M1"
+ },
+ "ambiente": {
+  "data": "2026-12-17T00:02:41",
+  "maquina": "roza-Nitro-ANV15-51",
+  "sistema": "Linux-7.0.0-48-generic-x86_64-desconhecido-with-glibc2.43",
+  "arquitetura": "x86_64",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13420H",
+  "threads_logicas": 12,
+  "nucleos_fisicos": 8,
+  "memoria_GiB": {
+   "MemTotal": 22.424697875976562,
+   "MemAvailable": 10.690418243408203
+  },
+  "gpus": [
+   {
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "compute_cap": "8.9",
+    "memory.total": "6141",
+    "memory.free": "5785",
+    "driver_version": "620.73.04",
+    "power.limit": "[N/A]",
+    "power.max_limit": "75.00",
+    "temperature.gpu": "53.95",
+    "clocks.max.sm": "3105",
+    "clocks.max.mem": "8001",
+    "pcie.link.gen.max": "4",
+    "pcie.link.width.max": "8",
+    "SMs": 20,
+    "clock_kHz": 2130000
+   }
+  ],
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "numba": "0.68.1",
+  "numba_threads": 12,
+  "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "nvcc": {
+   "/usr/bin/nvcc": "Build cuda_12.4.r12.4/compiler.34097967_0",
+   "/usr/local/cuda/bin/nvcc": "Build cuda_13.1.r13.1/compiler.37061995_0"
+  },
+  "gfortran": "",
+  "docker": "Docker version 29.10.2, build 57d3ebd",
+  "git": {
+   "commit": "107327a378418764d94b53c3ceea82731a8f1d89",
+   "ramo": "main",
+   "alterado": true,
+   "hash_diff": "c5238ff2fec13d49"
+  }
+ },
+ "inicio": "2026-12-17T00:02:41",
+ "fim": "2026-12-17T00:03:30",
+ "concluido": true
+}

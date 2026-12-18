@@ -1,0 +1,7 @@
+  coluna z_1s: dE/dp+ = +0.0436, dE/dp- = -0.0926
+  coluna z_2s: dE/dp+ = +0.0428, dE/dp- = -0.0613
+  coluna z_2p: dE/dp+ = +0.0312, dE/dp- = -0.0351
+  coluna beta: dE/dp+ = +0.0197, dE/dp- = -0.0405
+  S11 = 0.0395 (hidrogenoide 0.0438); H11 = 1.703 (hidrogenoide 2)
+  autovalores de S^-1 H (com reg. 1%): [ 1.041  2.364  7.514 43.401]
+  tau crítico = 4/lambda_max = 0.0922; multiplicador com tau=0.2: -3.34

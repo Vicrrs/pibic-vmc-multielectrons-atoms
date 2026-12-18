@@ -1,0 +1,70 @@
+{
+ "nome": "A_passo0.025",
+ "opcoes": {
+  "iters": 150,
+  "W": 1024,
+  "sweeps": 400,
+  "aquec": 300,
+  "tau": 0.2,
+  "passo_max": 0.025,
+  "limite": "maxabs",
+  "reg_rel": 0.01,
+  "reg_abs": 1e-06,
+  "solver": "solve",
+  "corte_espectral": 1e-10,
+  "agenda": "const",
+  "gama": 0.99,
+  "t0": 50.0,
+  "alfa": 0.5,
+  "fator_oscil": 0.5,
+  "fator_cresce": 1.05,
+  "tau_min": 0.0001,
+  "sementes": "indep",
+  "semente": 31,
+  "semente_legado": 500,
+  "fase": 1
+ },
+ "modelo": "C M1: 1-zeta, Jastrow=pade1, SM=-, 1 det(s), 4 par\u00e2metros",
+ "nomes": [
+  "z_1s",
+  "z_2s",
+  "z_2p",
+  "beta"
+ ],
+ "metricas": {
+  "parametros": {
+   "z_1s": {
+    "pico_a_pico": 0.026587474215679308,
+    "desvio": 0.012472254143362912,
+    "corr_passos": -1.0,
+    "oscil_par_impar": 0.024894168385618975
+   },
+   "z_2s": {
+    "pico_a_pico": 0.020779091984998166,
+    "desvio": 0.005070120945703473,
+    "corr_passos": 0.10344827586206896,
+    "oscil_par_impar": 0.00013477113463222778
+   },
+   "z_2p": {
+    "pico_a_pico": 0.008453532871898872,
+    "desvio": 0.0019520192885406978,
+    "corr_passos": -0.4482758620689655,
+    "oscil_par_impar": 0.0014972781738999963
+   },
+   "beta": {
+    "pico_a_pico": 0.03584012191247277,
+    "desvio": 0.008934120750087381,
+    "corr_passos": -0.5862068965517241,
+    "oscil_par_impar": 0.004860231064700127
+   }
+  },
+  "frac_saturacao_total": 0.96,
+  "frac_saturacao_final": 0.9666666666666667,
+  "E_media_terco": -37.697449023310206,
+  "erro_media_terco": 0.0012968633110906945,
+  "cond_S_mediana": 110.29353541002746,
+  "norma_f_final": 0.021326748474190915,
+  "norma_dp_final": 0.026423355263630814
+ },
+ "tempo_otimizacao_s": 65.06950698999935
+}

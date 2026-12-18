@@ -1,0 +1,16 @@
+[M0] C M0: 1-zeta, Jastrow=nenhum, SM=-, 1 det(s), 3 parâmetros
+    E = -37.59259 +- 0.00462  var = 11.402  corr = -61.4%  tau_int = 9.95  npar = 3  t_opt = 227s
+[M1] C M1: 1-zeta, Jastrow=pade1, SM=-, 1 det(s), 4 parâmetros
+    E = -37.69414 +- 0.00184  var = 2.328  corr = 3.5%  tau_int = 5.77  npar = 4  t_opt = 237s
+[M2] C M2: 1-zeta, Jastrow=pade2, SM=-, 1 det(s), 5 parâmetros
+    E = -37.69592 +- 0.00306  var = 2.670  corr = 4.7%  tau_int = 6.30  npar = 5  t_opt = 233s
+[M3] C M3: 2-zeta, Jastrow=pade2, SM=-, 1 det(s), 12 parâmetros
+    E = -37.78982 +- 0.00077  var = 0.921  corr = 64.7%  tau_int = 6.15  npar = 12  t_opt = 260s
+[M4] C M4: 3-zeta, Jastrow=pade2, SM=-, 1 det(s), 18 parâmetros
+    E = -37.78921 +- 0.00078  var = 0.926  corr = 64.3%  tau_int = 6.18  npar = 18  t_opt = 284s
+[M5a] C M5a: 1-zeta, Jastrow=pade2, SM=en+ee+een, 1 det(s), 16 parâmetros
+    E = -37.75611 +- 0.00323  var = 3.396  corr = 43.2%  tau_int = 10.77  npar = 16  t_opt = 1121s
+[M5] C M5: 2-zeta, Jastrow=pade2, SM=en+ee+een, 1 det(s), 23 parâmetros
+    E = -37.81199 +- 0.00046  var = 0.374  corr = 78.9%  tau_int = 5.33  npar = 23  t_opt = 1840s
+[M6] C M6: 2-zeta, Jastrow=pade2, SM=en+ee+een, 2 det(s), 24 parâmetros
+    E = -37.82094 +- 0.00044  var = 0.345  corr = 84.6%  tau_int = 5.32  npar = 24  t_opt = 1128s
